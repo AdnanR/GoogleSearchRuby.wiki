@@ -29,9 +29,11 @@ That should install the Ruby DevKit
 Next you'll want to install the Cucumber Ruby gems, using same command shell, do following steps
 
 gem install bundler
+
 Go to the gem file folder (i.e. C:\git\GoogleSearchRuby)
 
 bundle install
+
 Install support for colored output on Windows (Optional but recommended)
 
 follow instructions on http://qastuffs.blogspot.com.au/2011/02/how-to-install-ansicon-for-cucumber-to.html

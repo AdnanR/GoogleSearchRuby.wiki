@@ -2,6 +2,8 @@ Welcome to the GoogleSearchRuby wiki!
 
 > Note: The screenshots mentioned in the code can be found in the Docs folder.
 
+> The Scenario Outline runs for 4 different search terms and would fail in the last iteration
+
 Go to the Ruby Installer page at http://rubyinstaller.org/downloads/
 
 Click on the link to download "Ruby 2.0.0 (x64)" 
